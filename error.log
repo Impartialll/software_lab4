@@ -1,0 +1,6 @@
+2026-12-20T17:21:14.291722500 | PROCESS | RawStudent[firstName=dmytro, lastName=kravchenko, email=dmytro.kravchenko@example.com, age=abc] | Вік не є числом: 'abc'
+2026-12-20T17:21:14.293723200 | PROCESS | RawStudent[firstName=oksana, lastName=boyko, email=oksana.boyko#example.com, age=23] | Некоректний email: 'oksana.boyko#example.com'
+2026-12-20T17:21:14.294723900 | PROCESS | RawStudent[firstName=taras, lastName=oliynyk, email=taras.oliynyk@example.com, age=5] | Вік поза допустимим діапазоном 16-100: 5
+2026-12-20T17:21:14.294723900 | PROCESS | RawStudent[firstName=bohdan, lastName=rudenko, email=bohdan.rudenko@example.com, age=150] | Вік поза допустимим діапазоном 16-100: 150
+2026-12-20T17:21:14.302726600 | PROCESS | RawStudent[firstName=, lastName=hrytsenko, email=empty.name@example.com, age=21] | Порожнє ім'я або прізвище
+2026-12-20T17:21:14.303727700 | READ | рядок 12 [natalia,moroz,natalia.moroz@example.com] | Incorrect number of tokens found in record: expected 4 actual 3
