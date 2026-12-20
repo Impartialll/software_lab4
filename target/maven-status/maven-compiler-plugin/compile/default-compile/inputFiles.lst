@@ -1,0 +1,12 @@
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\AuditJobListener.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\BatchConfig.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\ChunkLoggingListener.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\ErrorLogSkipListener.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\FlakyWriter.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\InvalidRecordException.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\ResultPrinter.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\RetryCounter.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\batch\StudentProcessor.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\model\RawStudent.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\model\Student.java
+C:\Users\maxut\dev\university\labs\docker\lab4\student-batch\src\main\java\com\example\studentbatch\StudentBatchApplication.java

@@ -1,0 +1,21 @@
+firstName,lastName,email,age
+olena,kovalenko,Olena.Kovalenko@Example.com,20
+ANDRII,shevchenko, andrii.shevchenko@example.com ,21
+maria,bondar,maria.bondar@example.com,19
+ivan,melnyk,ivan.melnyk@example.com,22
+sofia,tkachenko,sofia.tkachenko@example.com,18
+dmytro,kravchenko,dmytro.kravchenko@example.com,abc
+oksana,boyko,oksana.boyko#example.com,23
+taras,oliynyk,taras.oliynyk@example.com,5
+yulia,savchenko,yulia.savchenko@example.com,24
+bohdan,rudenko,bohdan.rudenko@example.com,150
+natalia,moroz,natalia.moroz@example.com
+viktor,lysenko,viktor.lysenko@example.com,25
+kateryna,polishchuk,kateryna.polishchuk@example.com,20
+,hrytsenko,empty.name@example.com,21
+roman,marchenko,roman.marchenko@example.com,26
+olena,kovalenko,OLENA.KOVALENKO@example.com,20
+anna,petrenko,anna.petrenko@example.com,19
+oleh,vasylenko,oleh.vasylenko@example.com,27
+halyna,zinchenko,halyna.zinchenko@example.com,22
+pavlo,romanenko,pavlo.romanenko@example.com,23
